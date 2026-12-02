@@ -9,7 +9,7 @@
 # repo's fuzzing CI.
 # ============================================================
 
-FROM gcr.io/oss-fuzz-base/base-builder@sha256:1f9cf74bc3d7029b528494542f9d9851b256dceed38d3f420989434dc5ae0760
+FROM gcr.io/oss-fuzz-base/base-builder@sha256:59e7b4ef11c42c72fb639f2c7f91dde034a3e9a36e6881084fff3ab2076e2288
 
 COPY . $SRC/RateThrottle
 
